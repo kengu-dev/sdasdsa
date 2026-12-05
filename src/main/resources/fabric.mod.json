@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "roboticclient",
+  "version": "${version}",
+  "name": "Robotic Client",
+  "description": "Robotic Client for Minecraft 1.21.11 (Fabric): HUD modules, HUD editor, emotes and a custom menu.",
+  "authors": [
+    "Kengu"
+  ],
+  "contact": {
+    "sources": "https://github.com/robotic-client"
+  },
+  "license": "MIT",
+  "icon": "assets/roboticclient/textures/gui/logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cz.robotic.client.RoboticClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
